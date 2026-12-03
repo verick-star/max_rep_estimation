@@ -4,8 +4,11 @@ This website was built with drafter and estimates a lifter's one rep max and als
 
 Here is the link to the deployed website: https://verick-star.github.io/max_rep_estimation/
 
-Here is the link to the original walkthrough video: https://drive.google.com/file/d/1wqt66LY7I0mFPykklP5zXbfN7AIDr2r4/view?usp=sharing
-Here is the link to the updated walkthrough video with user feedback added: https://drive.google.com/file/d/1y3D8LKIuK7LK7tbd2DqzviiGAVw47w7s/view?usp=sharing
+Here is the link to the original walkthrough video: 
+https://drive.google.com/file/d/1wqt66LY7I0mFPykklP5zXbfN7AIDr2r4/view?usp=sharing
+
+Here is the link to the updated walkthrough video with user feedback added: 
+https://drive.google.com/file/d/1y3D8LKIuK7LK7tbd2DqzviiGAVw47w7s/view?usp=sharing
 
 # Website Features 
 Go to Calculator: User will enter weight lifted and reps done to calculate the estimated 1 rep max.

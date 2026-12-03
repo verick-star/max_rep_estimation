@@ -292,7 +292,7 @@ results(
     "Alice",
     150.0,
     "Deadlift",
-    400
+    400.0,
     3
 )
 

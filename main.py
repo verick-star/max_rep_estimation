@@ -120,19 +120,22 @@ def results(state: State,
         reps == ""):
         return missing_data(state)
 
-    bodyweight = float(bodyweight)
-    weight = float(weight)
-    reps = int(reps)
+    numeric_bodyweight = float(bodyweight)
+    numeric_weight = float(weight)
+    numeric_reps = int(reps)
 
-    one_rm = calculate_1rm(weight, reps)
+    one_rm = calculate_1rm(
+        numeric_weight,
+        numeric_reps
+    )
 
     state.name = name
-    state.bodyweight = bodyweight
+    state.bodyweight = numeric_bodyweight
 
     new_lift = Lift(
         exercise,
-        weight,
-        reps,
+        numeric_weight,
+        numeric_reps,
         one_rm
     )
 

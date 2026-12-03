@@ -93,17 +93,37 @@ def calculator(state: State):
         "Number of reps:",
         TextBox("reps"),
         "",
-        Button("Calculate 1RM", results)
+        Button("Calculate 1RM", results),
+        Button("Home", index)
+    ])
+
+@route
+def missing_data(state: State):
+    """Displays an error page when required data is missing."""
+    return Page(state, [
+        "Oops, there is missing data for you to enter.",
+        Button("Back", calculator)
     ])
 
 @route
 def results(state: State,
             name: str,
-            bodyweight: float,
+            bodyweight: str,
             exercise: str,
-            weight: float,
-            reps: int):
+            weight: str,
+            reps: str):
     """Calculates, stores, and displays the user's estimated one rep max."""
+
+    if (name == "" or
+        bodyweight == "" or
+        weight == "" or
+        reps == ""):
+        return missing_data(state)
+
+    bodyweight = float(bodyweight)
+    weight = float(weight)
+    reps = int(reps)
+
     one_rm = calculate_1rm(weight, reps)
 
     state.name = name

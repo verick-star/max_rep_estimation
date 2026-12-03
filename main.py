@@ -297,7 +297,7 @@ results(
 )
 
 assert_equal(test_state.name, "Alice")
-assert_equal(test_state.bodyweight, 150.0)
+assert_equal(test_state.numeric_bodyweight, 150.0)
 assert_equal(test_state.total_calculations, 1)
 
 #history Unit Test

@@ -290,10 +290,10 @@ test_state = State("", 0.0, [], 0)
 results(
     test_state,
     "Alice",
-    150.0,
+    "150.0",
     "Deadlift",
-    400.0,
-    3
+    "400"
+    "3"
 )
 
 assert_equal(test_state.name, "Alice")
